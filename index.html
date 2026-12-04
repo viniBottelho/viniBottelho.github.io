@@ -64,6 +64,15 @@
   .note{font-size:.86rem;color:var(--muted);border-left:3px solid var(--line);padding-left:10px;margin:0 0 18px}
   .links{display:flex;flex-wrap:wrap;gap:8px}
 
+  /* Laboratórios */
+  .labs-title{font-size:1.15rem;margin:44px 0 4px}
+  .labs-sub{color:var(--muted);margin:0 0 18px;font-size:.95rem}
+  .labs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .labs .project{grid-template-columns:1fr;margin-bottom:0}
+  .labs .project .body{display:flex;flex-direction:column}
+  .labs .project .links{margin-top:auto}
+  @media (max-width:820px){.labs{grid-template-columns:1fr}}
+
   /* Grade de habilidades */
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
   .tile{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px}
@@ -207,6 +216,43 @@
         </div>
       </div>
     </article>
+
+    <h3 class="labs-title">Laboratórios técnicos</h3>
+    <p class="labs-sub">Projetos práticos do curso Cibersegurança do Zero à Prática (DIO / Santander), feitos em máquinas virtuais isoladas.</p>
+    <div class="labs">
+      <article class="project">
+        <div class="body">
+          <p class="meta">DIO / Santander · Laboratório</p>
+          <h3>Laboratório de autenticação: Kali Linux, Nmap e Medusa</h3>
+          <p>Teste de força bruta contra o Metasploitable 2 numa rede host-only do VirtualBox, seguido da correção e do reteste.</p>
+          <ul>
+            <li>Mapeei os serviços com Nmap e testei credenciais em FTP, HTTP e SMB com o Medusa, identificando as tentativas nos logs.</li>
+            <li>Substituí a senha padrão do FTP e confirmei no reteste que as 5 senhas da lista passaram a ser rejeitadas.</li>
+            <li>Restringi no Samba a consulta anônima que expunha 35 usuários.</li>
+          </ul>
+          <ul class="tags"><li>Nmap</li><li>Medusa</li><li>Hardening</li><li>Análise de logs</li></ul>
+          <div class="links">
+            <a class="btn outline" href="https://github.com/viniBottelho/lab-autenticacao-medusa" target="_blank" rel="noopener">Repositório <small>GitHub</small></a>
+          </div>
+        </div>
+      </article>
+      <article class="project">
+        <div class="body">
+          <p class="meta">DIO / Santander · Laboratório</p>
+          <h3>Estudo de ransomware e keylogger em Python</h3>
+          <p>Estudo em ambiente controlado de como funcionam a captura de teclado e a criptografia de arquivos, para entender a detecção e a defesa.</p>
+          <ul>
+            <li>Adaptei scripts Python de aula para estudar captura de teclado e criptografia com Fernet.</li>
+            <li>Recuperei 3 arquivos fictícios e validei que uma chave incorreta é rejeitada.</li>
+            <li>Documentei a detecção e a quarentena de um exemplo de aula pelo Microsoft Defender.</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>Criptografia</li><li>Microsoft Defender</li></ul>
+          <div class="links">
+            <a class="btn outline" href="https://github.com/viniBottelho/laboratorio-malware-dio" target="_blank" rel="noopener">Repositório <small>GitHub</small></a>
+          </div>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -219,7 +265,7 @@
       <div class="tile"><h4>Desenvolvimento seguro</h4><p>Fundamentos de SSDLC e NIST SSDF, auditoria de dependências e testes de integração.</p></div>
       <div class="tile"><h4>Projetos e qualidade</h4><p>Scrum, Lean, Kanban/Trello, documentação técnica, testes E2E e CI com GitHub Actions.</p></div>
       <div class="tile"><h4>Dados e BI</h4><p>Power BI, Power Query, DAX e SQL.</p></div>
-      <div class="tile"><h4>Ferramentas</h4><p>Python, Git/GitHub, Linux, Windows, Nmap, Burp Suite e npm audit.</p></div>
+      <div class="tile"><h4>Ferramentas</h4><p>Python, Git/GitHub, Linux, Kali Linux, Windows, Nmap, Burp Suite, Medusa e npm audit.</p></div>
       <div class="tile"><h4>Idiomas</h4><p>Inglês avançado e espanhol básico.</p></div>
     </div>
   </div>
